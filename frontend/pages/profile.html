@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Profile - FitTrack</title>
+    <link rel="stylesheet" href="../public/css/style.css">
+    <link rel="stylesheet" href="../public/css/profile.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">FitTrack</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                <li class="nav-item"><a href="activity.html" class="nav-link">Activity</a></li>
+                <li class="nav-item"><a href="nutrition.html" class="nav-link">Nutrition</a></li>
+                <li class="nav-item"><a href="progress.html" class="nav-link">Progress</a></li>
+                <li class="nav-item"><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li class="nav-item"><a href="profile.html" class="nav-link active">Profile</a></li>
+                <li class="nav-item"><a href="login.html" class="nav-link">Logout</a></li>
+            </ul>
+            <div class="menu-toggle">☰</div>
+        </div>
+    </nav>
+
+    <div class="container profile-container">
+        <h2 class="section-title">Your Profile</h2>
+        
+        <div class="profile-card">
+            <img src="https://ui-avatars.com/api/?name=John+Doe&size=150&background=4ecdc4&color=fff" alt="Profile Picture" class="profile-pic">
+            <h2 class="profile-name">John Doe</h2>
+            <p class="profile-email">john.doe@example.com</p>
+            <div class="profile-stats">
+                <div class="profile-stat">
+                    <span class="stat-value">28</span>
+                    <span class="stat-label">Workouts</span>
+                </div>
+                <div class="profile-stat">
+                    <span class="stat-value">7</span>
+                    <span class="stat-label">Week Streak</span>
+                </div>
+                <div class="profile-stat">
+                    <span class="stat-value">12 lbs</span>
+                    <span class="stat-label">Lost</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-container">
+            <h3 class="form-title">Update Profile Information</h3>
+            <form id="profileForm">
+                <div class="form-group">
+                    <label for="fullName" class="form-label">Full Name</label>
+                    <input type="text" id="fullName" class="form-input" value="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" id="email" class="form-input" value="john.doe@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="age" class="form-label">Age</label>
+                    <input type="number" id="age" class="form-input" value="32" required>
+                </div>
+                <div class="form-group">
+                    <label for="height" class="form-label">Height (cm)</label>
+                    <input type="number" id="height" class="form-input" value="175" required>
+                </div>
+                <div class="form-group">
+                    <label for="weight" class="form-label">Weight (kg)</label>
+                    <input type="number" id="weight" class="form-input" value="78" required>
+                </div>
+                <div class="form-group">
+                    <label for="goal" class="form-label">Fitness Goal</label>
+                    <select id="goal" class="form-input" required>
+                        <option value="weight_loss">Weight Loss</option>
+                        <option value="muscle_gain" selected>Muscle Gain</option>
+                        <option value="maintenance">Maintenance</option>
+                        <option value="endurance">Endurance</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Update Profile</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 FitTrack - Fitness Tracker. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../public/js/profile.js"></script>
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

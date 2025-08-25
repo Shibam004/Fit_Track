@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitTrack - Fitness Tracker</title>
+    <link rel="stylesheet" href="./public/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">FitTrack</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="pages/about.html" class="nav-link">About Us</a></li>
+                <li class="nav-item"><a href="pages/activity.html" class="nav-link">Activity</a></li>
+                <li class="nav-item"><a href="pages/nutrition.html" class="nav-link">Nutrition</a></li>
+                <li class="nav-item"><a href="pages/progress.html" class="nav-link">Progress</a></li>
+                <li class="nav-item"><a href="pages/dashboard.html" class="nav-link">Dashboard</a></li>
+                <li class="nav-item"><a href="pages/profile.html" class="nav-link">Profile</a></li>
+                <li class="nav-item"><a href="pages/login.html" class="nav-link">Login</a></li>
+            </ul>
+            <div class="menu-toggle">☰</div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Track Your Fitness Journey</h1>
+            <p>Monitor your activities, nutrition, and progress all in one place. Achieve your fitness goals with our comprehensive tracking tools.</p>
+            <a href="pages/signup.html" class="btn btn-primary">Get Started</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Features</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🚶‍♂️</div>
+                    <h3>Activity Tracking</h3>
+                    <p>Track your daily steps, workouts, and distance covered. Set goals and monitor your progress.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🍎</div>
+                    <h3>Nutrition & Diet</h3>
+                    <p>Log your meals, count calories, and maintain a balanced diet to support your fitness goals.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Progress Monitoring</h3>
+                    <p>Visualize your progress with charts and statistics. Set targets and celebrate achievements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 FitTrack - Fitness Tracker. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

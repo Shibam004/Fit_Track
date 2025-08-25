@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress Tracking - FitTrack</title>
+    <link rel="stylesheet" href="../public/css/style.css">
+    <link rel="stylesheet" href="../public/css/progress.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">FitTrack</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                <li class="nav-item"><a href="activity.html" class="nav-link">Activity</a></li>
+                <li class="nav-item"><a href="nutrition.html" class="nav-link">Nutrition</a></li>
+                <li class="nav-item"><a href="progress.html" class="nav-link active">Progress</a></li>
+                <li class="nav-item"><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li class="nav-item"><a href="profile.html" class="nav-link">Profile</a></li>
+                <li class="nav-item"><a href="login.html" class="nav-link">Logout</a></li>
+            </ul>
+            <div class="menu-toggle">☰</div>
+        </div>
+    </nav>
+
+    <div class="container progress-container">
+        <h2 class="section-title">Your Progress & Goals</h2>
+        
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-value">7 days</div>
+                <div class="stat-label">Current Streak</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">78%</div>
+                <div class="stat-label">Monthly Goal</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">12 lbs</div>
+                <div class="stat-label">Weight Loss</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">28</div>
+                <div class="stat-label">Workouts Completed</div>
+            </div>
+        </div>
+
+        <div class="progress-section">
+            <h3>Weight Loss Progress</h3>
+            <div class="progress-info">
+                <span>Start: 90 kg</span>
+                <span>Current: 78 kg</span>
+                <span>Goal: 75 kg</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 80%;"></div>
+            </div>
+            <p class="progress-text">80% of goal achieved</p>
+        </div>
+
+        <div class="progress-section">
+            <h3>Daily Step Goal</h3>
+            <div class="progress-info">
+                <span>Today: 8,542 steps</span>
+                <span>Goal: 10,000 steps</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 85.42%;"></div>
+            </div>
+            <p class="progress-text">85% of goal achieved</p>
+        </div>
+
+        <div class="progress-section">
+            <h3>Workout Consistency</h3>
+            <div class="progress-info">
+                <span>This Week: 4/5 workouts</span>
+                <span>Goal: 5 workouts weekly</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 80%;"></div>
+            </div>
+            <p class="progress-text">80% of goal achieved</p>
+        </div>
+
+        <div class="form-container">
+            <h3 class="form-title">Set New Goal</h3>
+            <form id="goalForm">
+                <div class="form-group">
+                    <label for="goalType" class="form-label">Goal Type</label>
+                    <select id="goalType" class="form-input" required>
+                        <option value="weight_loss">Weight Loss</option>
+                        <option value="muscle_gain">Muscle Gain</option>
+                        <option value="steps">Daily Steps</option>
+                        <option value="workouts">Workouts per Week</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="targetValue" class="form-label">Target Value</label>
+                    <input type="number" id="targetValue" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="timeline" class="form-label">Timeline (weeks)</label>
+                    <input type="number" id="timeline" class="form-input" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Set Goal</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 FitTrack - Fitness Tracker. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../public/js/progress.js"></script>
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

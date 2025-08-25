@@ -1,0 +1,47 @@
+{
+  "name": "fitness-tracker",
+  "version": "1.0.0",
+  "description": "A comprehensive fitness tracking application with activity, nutrition, and progress tracking",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "install-deps": "npm install express mongoose bcryptjs jsonwebtoken dotenv cors express-validator && npm install --save-dev nodemon",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "fitness",
+    "tracker",
+    "health",
+    "exercise",
+    "nutrition",
+    "workout",
+    "activity",
+    "progress"
+  ],
+  "author": "SHIBAM KARMAKAR",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^7.8.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/fitness-tracker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/fitness-tracker/issues"
+  },
+  "homepage": "https://github.com/yourusername/fitness-tracker#readme"
+}

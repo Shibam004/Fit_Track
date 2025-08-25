@@ -1,0 +1,43 @@
+.nutrition-container {
+    padding: 2rem 0;
+}
+
+.form-container {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.form-title {
+    margin-bottom: 1.5rem;
+    color: var(--secondary-color);
+}
+
+.food-log {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.food-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.food-item:last-child {
+    border-bottom: none;
+}
+
+.food-name {
+    font-weight: 500;
+}
+
+.food-calories {
+    color: var(--accent-color);
+    font-weight: 600;
+}
